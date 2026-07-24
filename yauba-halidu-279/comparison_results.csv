@@ -1,0 +1,5 @@
+Algorithm,Time_Mean_s,Time_Std_s,Length_Mean_m,Length_Std_m,Clear_Mean_m,Clear_Std_m,Nodes_Mean,Nodes_Std,Kappa_Mean,Kappa_Std,TV_Mean,TV_Std,Success_Rate,Kinematic_Feasibility
+Standard A*,0.003,0.001,32.728,3.464,1.000,0.000,228.600,27.434,1.000,0.000,7.692,3.098,100%,0%
+Basic Hybrid A*,0.011,0.003,33.431,4.038,1.000,0.000,377.600,12.737,1.000,0.000,7.060,1.549,100%,0%
+Enhanced Hybrid A*,1.751,0.528,40.638,7.870,1.000,0.000,128.200,23.025,1.414,0.000,9.430,3.081,100%,100%
+RRT*,1.746,0.435,29.877,3.517,1.000,0.000,1942.700,244.394,0.442,0.150,1.478,0.683,100%,0%

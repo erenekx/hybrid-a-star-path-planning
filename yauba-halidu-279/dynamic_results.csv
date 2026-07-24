@@ -1,0 +1,11 @@
+trial_id,obs_type,num_obstacles,success,plan_time_s,replan_count,replan_time_ms,path_length_m,min_clearance,path_deviation
+D01,Pedestrian,1,1,1.7601,8,1515.7,99.579,1.0,0.214
+D02,Pedestrian,1,1,1.6683,0,0.0,99.579,1.0,0.0
+D03,Pedestrian,1,1,1.6446,0,0.0,99.579,1.0,0.0
+D04,Vehicle,1,1,1.6823,0,0.0,99.579,1.0,0.0
+D05,Vehicle,1,1,1.628,0,0.0,99.579,1.0,0.0
+D06,Vehicle,1,1,1.614,0,0.0,99.579,1.0,0.0
+D07,Crossing,1,1,1.7276,2,1466.8,99.579,1.0,0.214
+D08,Crossing,1,1,1.6191,0,0.0,99.579,1.0,0.0
+D09,Multi-obstacle,2,1,1.6681,8,1548.2,99.579,1.0,0.214
+D10,Multi-obstacle,2,1,1.7204,0,0.0,99.579,1.0,0.0
